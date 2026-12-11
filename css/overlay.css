@@ -1,0 +1,25 @@
+@font-face {
+    font-family: dos;
+    src: url('../assets/fonts/ModernDOS/ModernDOS9x16.ttf') format('truetype');
+}
+
+#boot-overlay,
+#boot-overlay * {
+    font-family: dos; 
+    color: rgb(150, 250, 0);
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background-color: #111111;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    padding: 5px 5px 5px 20px;
+    transition: opacity 0.3s ease, visibility 0.4s ease;
+}
+
+#boot-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}

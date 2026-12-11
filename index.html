@@ -4,12 +4,23 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Icaro's Space</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <link rel="stylesheet" href="css/overlay.css">
         <link rel="stylesheet" href="css/style.css">
     </head>
     <body>
+
+        <div id="boot-overlay">
+            <h1>Booting...</h1>
+         </div>
+
         <main>
             <nav id="taskbar">
-                <ul id="taskbar-ul">
+                <div id="taskbar-icon-container">
+                    <img id="taskbar-icon" src="./assets/icons/border-width.svg " alt="Menu Icon" id="menu-icon">
+                </div>
+                
+                <ul id="taskbar-open">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="projects.html">Projects</a></li>
@@ -22,5 +33,7 @@
             </div>
 
         </main>
+
+        <script src="js/boot.js"></script>
     </body>
 </html>
