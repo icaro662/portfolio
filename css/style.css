@@ -1,0 +1,51 @@
+@font-face {
+    font-family: plex;
+    src: url('../assets/font/IBMPlexMono-Medium.ttf') format('truetype');
+}
+
+* {
+    font-family: plex;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: blue;
+}
+
+#taskbar {
+    display: flex;
+    flex-direction: row;
+    height: 30px;
+    background-color: rgb(170, 165, 165);
+    justify-content: center;
+    border-bottom: 5px groove rgb(117, 114, 114);
+}
+
+#taskbar-ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    list-style-type: none;
+    padding: 5px;
+    margin: 0;
+}
+
+#desktop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url('../assets/wallpapers/hatred.jpg');
+    background-size: cover;
+    background-position: center;
+}
