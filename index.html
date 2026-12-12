@@ -11,13 +11,20 @@
     <body>
 
         <div id="boot-overlay">
-            <h1>Booting...</h1>
+            <p>choosing wallpaper...</p>
          </div>
 
-        <main>
+        <main>  
+            <div id="desktop">
+                <div class="desktop-app" id="about-icon">
+                    <img src="./assets/icons/about.png" alt="About Icon">
+                    <p>About</p>
+                </div>
+            </div>
+            
             <nav id="taskbar">
                 <div id="taskbar-icon-container">
-                    <img id="taskbar-icon" src="./assets/icons/border-width.svg " alt="Menu Icon" id="menu-icon">
+                    <img id="taskbar-icon" src="./assets/icons/start.png " alt="Menu Icon">
                 </div>
                 
                 <ul id="taskbar-open">
@@ -27,11 +34,6 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
-
-            <div id="desktop">
-               
-            </div>
-
         </main>
 
         <script src="js/boot.js"></script>
