@@ -1,10 +1,10 @@
 @font-face {
-    font-family: plex;
-    src: url('../assets/fonts/IBMPlexMono/IBMPlexMono-SemiBold.ttf') format('truetype');
+    font-family: tahoma;
+    src: url('../assets/fonts/tahoma.ttf') format('truetype');
 }
 
 * {
-    font-family: plex;
+    font-family: tahoma;
     box-sizing: border-box;
 }
 
@@ -33,34 +33,70 @@ main {
 }
 
 #taskbar {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 0.25fr 2.5fr 0.2fr;
+    grid-template-rows: 1fr;
     height: 30px;
-    gap: 20px;
-    background: linear-gradient(to top, #003a70, #5589b9);
+    gap: 0px;
+    background: linear-gradient(to top, #245DDB 0%, #245DDB 75%, #4b8dea 100%);
     padding: 0%;
 }
 
-#taskbar-icon-container  {
+#taskbar > div {
+    min-width: 0;
+    min-height: 0;
+}
+
+#taskbar-startmenu,
+#taskbar-startmenu-icon {
+    display: block;
     height: 100%;
+    width: 5.7em;
+    margin-bottom: 0px;
+    image-rendering: pixelated;
     cursor: pointer;
 }
 
-#taskbar-icon {
-    display: block;
-    height: 100%;
-    z-index: 2;
-    width: auto;
-    margin-bottom: 0px;
-    image-rendering: pixelated;
+#taskbar-apps {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    gap: 15px;
+    padding: 5px;
+    margin: 0;
+    border-right: black 1px solid;
 }
 
-#taskbar-open {
+#taskbar-open-apps {        
+    min-width: 0;
     display: flex;
     flex-direction: row;
     gap: 15px;
     list-style-type: none;
     padding: 5px;
+    margin: 0;
+}
+
+#taskbar-tray {
+    font-size: 12px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    list-style-type: none;
+    margin: 0;
+    background: linear-gradient(to top, #1286E1 0%, #1286E1 75%, #18B4F1 100%);
+    border-left: 4px solid #21BCE6;
+}
+
+#taskbar-tray-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    list-style-type: none;
+    padding: 0px;
     margin: 0;
 }
 
@@ -79,4 +115,18 @@ main {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+.desktop-app {
+    font-size: 16px;
+    text-shadow: black 0.1em 0.1em 0.1em;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-align: center;
+    height: 48;
+    width: 48;
 }
