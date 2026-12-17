@@ -61,6 +61,7 @@ main {
     flex-grow: none;
     height: 100%;
     width: 6em;
+    margin-right: 3px;
     cursor: pointer;
 }
 
@@ -68,20 +69,35 @@ main {
     display: flex;
     flex-direction: row;
     position: relative;
-    gap: 15px;
-    padding: 5px;
     margin: 0;
     border-right: black 1px solid;
 }
 
 #taskbar-open-apps {        
-    min-width: 0;
-    display: flex;
+    width: 100%;
+    display: flex;  
+    align-items: center;
     flex-direction: row;
-    gap: 15px;
     list-style-type: none;
-    padding: 5px;
+    gap: 4px;
+    padding: 4px;
     margin: 0;
+}
+
+.taskbar-open-app-active {
+    display: flex;
+    height: 27px;
+    width: fit-content;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: white;
+    padding: 0px 7px 0px 5px;
+    gap: 5px;
+    background-color: #3c81f3;
+    border-left: 1px solid #77a7f7;
+    border-top: 1px solid #77a7f7;
+    border-radius: 3px;
 }
 
 #taskbar-tray {
@@ -109,11 +125,6 @@ main {
 
 #desktop {
     flex: 1;
-    display: grid;
-    grid-template-rows: repeat(20, 1fr);
-    grid-template-columns: repeat(20, 1fr);
-    align-items: center;
-    justify-content: center;
     min-height: 0;
     padding: 10px;
     width: 100%;
@@ -125,6 +136,8 @@ main {
 }
 
 .desktop-app {
+    position: relative;
+    max-width: fit-content;
     font-size: 12px;
     text-shadow: black 0.1em 0.1em 0.1em;
     color: white;
