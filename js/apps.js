@@ -42,10 +42,20 @@ try {
                         <p>This is the content of the ${appName.textContent} window.</p>
                     </div>
                 </div>
-            </div>
-            </div>
+                  <!-- Edges -->
+                  </div>
+            <div class="resize-handle n" data-dir="n"></div>
+            <div class="resize-handle s" data-dir="s"></div>
+            <div class="resize-handle e" data-dir="e"></div>
+            <div class="resize-handle w" data-dir="w"></div>
+
+            <!-- Corners -->
+            <div class="resize-handle ne" data-dir="ne"></div>
+            <div class="resize-handle nw" data-dir="nw"></div>
+            <div class="resize-handle se" data-dir="se"></div>
+            <div class="resize-handle sw" data-dir="sw"></div>
         `;
-                
+
         const header = windowElement.querySelector(".window-header");
             
         header.addEventListener("mousedown", (event) => {
@@ -66,6 +76,7 @@ try {
             document.addEventListener("mouseup", onMouseUp);
         });
 
+        
         
         const taskbarAppItem = document.createElement("li");
         taskbarAppItem.classList.add("taskbar-open-app-active");
