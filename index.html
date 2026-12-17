@@ -13,19 +13,19 @@
         <div id="boot-overlay">
            <ul id="boot-overlay-text">
            </ul>
-         </div>
+        </div>
 
         <main>  
             <div id="desktop">
                 <div class="desktop-app" id="about-app">
-                    <img src="./assets/icons/Information.png" alt="About Icon" height="36" width="36">
-                    <p>About me</p>
+                    <img src="./assets/icons/Information.png" alt="About Icon" height="36" width="36" inert="true">
+                    <p inert="true">About me</p>
                 </div>
             </div>
             
             <nav id="taskbar">
                 <div id="taskbar-startmenu">
-                    <img id="taskbar-startmenu-icon" src="./assets/icons/start.png " alt="Menu Icon" >
+                    <img id="taskbar-startmenu-icon" src="./assets/icons/start.png " alt="Menu Icon" inert="true">
                 </div>
                 <div id="taskbar-apps">
                     <div id="taskbar-separator">
@@ -37,14 +37,14 @@
                 <div id="taskbar-tray">
                     <ul id="taskbar-tray-icons">
                         <li>
-                            <span id="taskbar-clock">00:00 PM</span>
+                            <span id="taskbar-clock" inert="true">00:00 PM</span>
                         </li>
                     </ul>
                 </div>
             </nav>
         </main>
 
-        <script type="module" src="js/boot.js"></script>
+         <script type="module" src="js/boot.js"></script>
         <script type="module" src="js/clock.js"></script>
         <script type="module" src="js/apps.js"></script>
     </body>
